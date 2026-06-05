@@ -8,11 +8,15 @@
   --muted: #98a2b3;
   --font: "Manrope", sans-serif;
 }
+
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
+
 
 body {
   background: radial-gradient(circle at top, #141b26 0%, var(--bg) 55%);
