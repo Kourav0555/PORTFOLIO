@@ -1,4 +1,4 @@
-# PORTFOLIO
+# SAMPLE PORTFOLIO
 
 A modern, responsive developer portfolio built using **HTML and CSS**.
 ## Features
